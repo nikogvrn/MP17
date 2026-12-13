@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MP17/MP17.vcxproj" Id="b6733430-eba5-47fd-a1b2-431d654be898" />
+</Solution>
