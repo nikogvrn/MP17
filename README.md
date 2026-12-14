@@ -32,7 +32,7 @@ https://drive.google.com/file/d/1r4ZmgKxOJkSR1Fa0GonGovVeCKN7to8O/view?usp=shari
 
 ## 2. Структура проекта
 ```text
-DZ17/
+MP17/
 ├── main.c       # Главная функция, ввод и вывод данных
 ├── Funcii.c     # Реализация функции before_zero()
 ├── Header.h     # Объявление функции
